@@ -1,5 +1,5 @@
 module Output
   module Templates
-    VERSION = '7.6.0'.freeze
+    VERSION = '7.7.0'.freeze
   end
 end
