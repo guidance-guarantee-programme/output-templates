@@ -28,6 +28,7 @@ Gem::Specification.new do |spec|
 
   spec.add_development_dependency 'bundler'
   spec.add_development_dependency 'cucumber', '~> 2.0'
+  spec.add_development_dependency 'mutex_m'
   spec.add_development_dependency 'nokogiri', '~> 1.6'
   spec.add_development_dependency 'pry-byebug'
   spec.add_development_dependency 'rake'
